@@ -1,0 +1,9 @@
+# MCP configuration with sensitive tokens
+.mcp.json
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.local
